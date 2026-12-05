@@ -376,7 +376,8 @@ test("invalid and cancelled command paths fail closed with actionable usage", as
     [["provider", "install", "unknown"], /provider/i],
     [["owner", "unknown"], /owner <reset-password\|rotate-setup-token>/],
     [["update", "0.1.6", "extra"], /Usage: npx --yes run-spaceapp@latest update/],
-    [["uninstall", "--unknown"], /Usage: npx --yes run-spaceapp@latest uninstall/]
+    [["uninstall", "--unknown"], /Usage: npx --yes run-spaceapp@latest uninstall/],
+    [["reinstall", "--profile", "large"], /Usage: npx --yes run-spaceapp@latest reinstall/]
   ];
   for (const [args, pattern] of invalid) {
     await assert.rejects(() => run(args, options), pattern);
