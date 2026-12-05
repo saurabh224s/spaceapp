@@ -3,6 +3,10 @@
 Notable user-facing changes are documented here. This project follows
 Semantic Versioning.
 
+## Unreleased
+
+- Reject unsupported arguments to `reinstall` instead of silently ignoring them.
+
 ## [1.2.0] - 2026-11-11
 
 Changes since 1.1.9, up to the sanitized Space app @ a6f92b14f7 (the 1.2.0 c9 candidate's
